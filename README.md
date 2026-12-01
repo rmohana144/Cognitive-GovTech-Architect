@@ -47,8 +47,10 @@ Frontend → Flask Backend → AI Processing → Response Generation → User In
 - Personalized learning recommendations
 - Expanded government examination coverage
 
+
 ## Author
-[Your Name]
+**Mohana Ponn Meenakshi R N**
 
 ## Project Status
-[Completed / In Development]
+**Completed – Full Source Code Available**
+
