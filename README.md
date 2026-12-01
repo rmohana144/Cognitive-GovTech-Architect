@@ -308,8 +308,6 @@ The following interfaces can be documented:
 
 **Project Author:** Mohana Ponn Meenakshi
 
-**Current Academic Status:** Postgraduate (PG) Student
-
 **Project Classification:** Undergraduate (UG) Academic Project
 
 **Project Level:** Undergraduate
