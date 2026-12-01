@@ -303,19 +303,26 @@ The following interfaces can be documented:
 - Image-to-code reconstruction interface.
 - Application workflow and visualizations.
 
-## 11. PROJECT INFORMATION
-
-**Project Title:** Cognitive Gov Tech Architect
-
-**Project Category:** Artificial Intelligence and Intelligent Information Systems
-
-**Project Domain:** Conversational AI, Software Engineering, Multimodal Computing, and Career Intelligence
-
-**Technology Stack:** React.js, Python, Flask, and Streamlit
+## 11. PROJECT AUTHOR
+### AI-Driven Cognitive Learning, Technical Intelligence and Career Advancement Platform
 
 **Project Author:** Mohana Ponn Meenakshi
 
-**Academic Classification:** Undergraduate Final Year Project
+**Current Academic Status:** Postgraduate (PG) Student
+
+**Project Classification:** Undergraduate (UG) Academic Project
+
+**Project Level:** Undergraduate
+
+**Project Domain:**
+Artificial Intelligence, Conversational AI, Machine Learning,
+Multimodal Computing, Software Engineering and Career Intelligence
+
+**Project Completion Status:** In Progress
+
+**Technology Stack:** React.js, Python, Flask and Streamlit
+
+---
 
 ## 12. DISCLAIMER
 
